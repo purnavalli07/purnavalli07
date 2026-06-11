@@ -1,6 +1,6 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;MERN+Stack+Developer;AI+Enthusiast;Problem+Solver)](https://git.io/typing-svg)
 # Hi 👋, I'm Ryali Purnavalli
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;MERN+Stack+Developer;AI+Enthusiast;Problem+Solver)](https://git.io/typing-svg)
 ### Full Stack Developer | MERN Stack Developer | AI Enthusiast | Problem Solver
 
 Building intelligent applications, scalable web solutions, and impactful software that solves real-world problems.
